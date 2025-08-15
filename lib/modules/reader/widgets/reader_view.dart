@@ -24,6 +24,7 @@ class ReaderView extends StatelessWidget {
     if (content.startsWith('\n')) {
       content = content.substring(1);
     }
+
     var screenUtils = ScreenUtil();
 
     return Container(
@@ -37,11 +38,12 @@ class ReaderView extends StatelessWidget {
       child: Text.rich(
         // TODO 加了TextAlign.justify后，会导致首行没缩进
         // textAlign: TextAlign.justify,
+        style: TextStyle(fontSize: ReaderConfig.instance.fontSize.sp),
         TextSpan(
           children: [
             TextSpan(
               text: content,
-              style: TextStyle(fontSize: ReaderConfig.instance.fontSize.sp),
+              // style: TextStyle(fontSize: ReaderConfig.instance.fontSize.sp),
             ),
           ],
         ),

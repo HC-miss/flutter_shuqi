@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:shuqi/core/utils/app_logger.dart';
 import 'package:shuqi/core/values/app_assets.dart';
 import 'package:shuqi/modules/main/bookshelf/bookshelf_page.dart';
 import 'package:shuqi/modules/main/home/home_page.dart';

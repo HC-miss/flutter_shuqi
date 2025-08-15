@@ -24,7 +24,7 @@
 1. Clone the repo
 
 ```cmd  
-$ git clone https://github.com/huanxsd/flutter_shuqi.git  
+$ git clone https://github.com/HC-miss/flutter_shuqi.git
 $ cd flutter_shuqi    
 ```
 
